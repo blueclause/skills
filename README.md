@@ -22,11 +22,11 @@ Choose your assistant, such as Claude Code, Codex or Cursor. Start a new session
 
 > We pay Aster Hosting USD 1,000 per month. Our signed order renews for 12 months after June 30, 2027. Section 7 requires notice by post. A signed amendment changes the notice period from 60 to 90 days before term end. Receipt is deemed three days after posting. Morgan needs seven days to review. All periods use calendar days. Is our March 24 reminder early enough?
 
-**Two days late.** Morgan needs to start by March 22 to avoid committing another USD 12,000.
+**Two days late.** The signed amendment moves the decision forward by 30 days. Another USD 12,000 is at stake.
 
-| Owner | Start review | Post by | Receipt due | Term ends |
-| --- | --- | --- | --- | --- |
-| Morgan | March 22 | March 29 | April 1 | June 30 |
+- **March 22** — Morgan starts the seven-day review.
+- **March 29** — Last day to post the notice.
+- **April 1** — Receipt deadline, 90 days before June 30.
 
 ## Put it to work
 
