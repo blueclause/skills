@@ -6,7 +6,7 @@
   <a href="skills/contract-management/SKILL.md">Read the skill</a>
 </p>
 
-The **contract-management** skill helps your agent find the clause that applies, compare redlines and work out when to act before renewal. Use it with your own files, without a Blueclause account.
+The **contract-management** skill helps your agent find the clause that applies, compare redlines and work out when to act before renewal. It works with your own files. No Blueclause account is required.
 
 ## Install
 
@@ -24,7 +24,7 @@ Choose your assistant, such as Claude Code, Codex or Cursor. Start a new session
 
 ## Work with saved contracts
 
-[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management) for reviewing, signing and tracking agreements. To search a workspace or manage reminders and signature requests, [connect your agent over MCP](https://blueclause.com/docs/connect-agent). Choose **Read only** for lookups.
+[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management) for reviewing, signing and tracking agreements. [Create a free account](https://blueclause.com/signup), then [connect your agent over MCP](https://blueclause.com/docs/connect-agent). Choose **Read only** for lookups.
 
 ## License
 
