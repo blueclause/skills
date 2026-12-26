@@ -12,7 +12,7 @@ Pick a contract file, a directory of agreements or an export from your current s
 
 Starting from scratch? Try one team’s agreements first. Switching systems? Compare the old and new registers before you move reminders. Already have a register? See what changed since last month.
 
-The skill is [one Markdown file](skills/contract-management/SKILL.md). It works from the versions you choose and leaves your files and systems unchanged. You get proposed edits, signing checklists and reminder schedules to apply yourself. No scripts or Blueclause account required.
+The skill is [one Markdown file](skills/contract-management/SKILL.md). It works from the copies you choose and leaves your files and systems unchanged. You get proposed edits, signing checklists and reminder schedules to apply yourself. No scripts or Blueclause account required.
 
 ## Install
 
@@ -40,8 +40,11 @@ Choose your assistant, such as Claude Code, Codex or Cursor. Start a new session
 | Replace a legacy system | “Compare these two exports by ID. Which agreements, costs, access rights or reminders would change or disappear? Tell me what you can’t verify. Keep both systems unchanged.” |
 | Add a contract | “Match this order to the register. Use our existing types. Show the source and confidence for each field. Ask me about anything uncertain.” |
 | Review a draft | “Compare this draft with our standard terms. Walk me through proposed changes one at a time.” |
+| Check a revision | “Compare these two clean copies. We asked for payment 30 days after invoice. Did the wording change the trigger? Flag any other edits.” |
 | Prepare to sign | “Compare the signing copy with what we approved. Map the fields to each recipient. Stop before sending.” |
 | Run a monthly review | “Compare this month’s register with last month’s. Show changed dates, owners and fees. Which decisions are overdue or due in the next 90 days?” |
+
+For a version check, provide a clean copy of each version and any changes you requested. The skill compares the visible terms directly. Comments, revision history and embedded files are out of scope. Supply each relevant attachment separately.
 
 ## Work with your team
 
